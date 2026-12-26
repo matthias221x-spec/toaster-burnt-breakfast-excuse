@@ -12,3 +12,5 @@ Toaster validation checks the 160 character ceiling and no wrapping quotes.
 Toaster readback verification asserts the written file matches the line exactly.
 Toaster usage: python3 main.py with MAKEFUN_OUTPUT_DIR set to a writable folder.
 The live badges above track this toaster entry's bounty, rank, and reward.
+
+Entry line is printed by main.py.
